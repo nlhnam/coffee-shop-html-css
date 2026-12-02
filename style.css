@@ -1134,6 +1134,30 @@ font-size: 24px;
   margin-bottom: 20px;
 }
 
+.link-back {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #767676;
+  margin: 32px 0;
+  
+}
+
+.link-back a {
+  color: #767676;
+  text-decoration: none;
+}
+
+.link-back a:hover {
+  color: #212121;
+}
+
+.link-back .current {
+  color: #0098db;
+  font-weight: 600;
+}
+
 /* 1 Ảnh chính lớn */
 .main-image-box {
   background-color: #F4F3EF;
@@ -1279,7 +1303,7 @@ font-size: 24px;
 
 .detail-add-btn {
   flex: 2;
-  background-color: #212121;
+  background-color: #0098db;
   color: #ffffff;
   text-decoration: none;
   text-align: center;
@@ -1292,14 +1316,16 @@ font-size: 24px;
 }
 
 .detail-add-btn:hover {
-  background-color: #0098db;
+  background-color: #ffffff;
+  color: #0098db;
+  border: 1px solid #0098db;
 }
 
 .detail-cart-link {
   flex: 1;
   background-color: #ffffff;
-  color: #212121;
-  border: 1px solid #212121;
+  color: #0098db;
+  border: 1px solid #0098db;
   text-decoration: none;
   text-align: center;
   padding: 16px 0;
@@ -1311,7 +1337,9 @@ font-size: 24px;
 }
 
 .detail-cart-link:hover {
-  background-color: #f4f3f0;
+  background-color: #0098db;
+  color: #ffffff;
+  border: 1px solid #ffffff;
 }
 
 
