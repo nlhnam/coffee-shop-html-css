@@ -615,8 +615,55 @@ body {
   row-gap: 25px;
 }
 
+/* ============================================================================== */
+/* PHÂN TRANG CỬA HÀNG (PAGINATION)                                               */
+/* ============================================================================== */
+.shop-content-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 52px;
+  padding-top: 28px;
+  border-top: 1px solid #eeeeee;
+}
+
+.page-btn {
+  min-width: 38px;
+  height: 38px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d4d2cc;
+  background-color: #ffffff;
+  color: #212121;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.page-btn:hover {
+  border-color: #0098db;
+  color: #0098db;
+}
+
+.page-btn.active {
+  background-color: #0098db;
+  border-color: #0098db;
+  color: #ffffff;
+}
+
+
+
 /* ==========================================================================
-  TRANG ĐĂNG NHẬP */
+  TRANG ĐĂNG NHẬP & ĐĂNG KÝ */
   
 .auth-page {
   background-image: url(./images/banner.jpg);
@@ -625,30 +672,19 @@ body {
   padding: 80px 24px;
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 .auth-wrapper {
   width: 100%;
-  max-width: 980px;
+  max-width: 480px;
   background-color: #ffffff;
   border: 1px solid #e5e5e5;
-  padding: 56px 48px;
-
-  display: grid;
-  grid-template-columns: 1fr 1px 1fr;
-  gap: 48px;
-  align-items: start;
-}
-
-/* Đường kẻ dọc màu xám nhạt ngăn cách 2 cột */
-.auth-divider {
-  width: 1px;
-  height: 100%;
-  background-color: #e5e5e5;
+  padding: 48px 42px;
 }
 
 .auth-title {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 600;
   letter-spacing: 2px;
   color: #212121;
@@ -699,7 +735,6 @@ body {
   text-decoration: underline;
 }
 
-
 .form-input {
   width: 100%;
   padding: 13px 14px;
@@ -712,7 +747,12 @@ body {
   transition: border-color 0.2s ease;
 }
 
+.form-input:focus {
+  border-color: #212121;
+}
+
 .auth-btn {
+  display: block;
   width: 100%;
   background-color: #212121;
   color: #ffffff;
@@ -722,6 +762,8 @@ body {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1.5px;
+  text-align: center;
+  text-decoration: none;
   cursor: pointer;
   margin-top: 6px;
   transition: all 0.2s ease;
@@ -735,12 +777,27 @@ body {
 .auth-btn.outline {
   background-color: #ffffff;
   color: #212121;
+  margin-top: 0;
 }
 
 .auth-btn.outline:hover {
   background-color: #212121;
   color: #ffffff;
   border-color: #212121;
+}
+
+/* Phần chuyển đổi giữa Đăng nhập & Đăng ký */
+.auth-switch {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e5e5;
+  text-align: center;
+}
+
+.auth-switch-text {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 12px;
 }
 /* ==========================================================================
   footer */
