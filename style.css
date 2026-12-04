@@ -299,7 +299,7 @@ body {
 
 .products-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 24px;
 }
 
@@ -337,7 +337,15 @@ body {
 }
 
 .product-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   margin-bottom: 14px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
 }
 
 .title-price-row {
@@ -345,20 +353,27 @@ body {
   justify-content: space-between;
   align-items: flex-start;
   gap: 12px;
+  min-height: 40px;
   margin-bottom: 6px;
 }
 
+.title-price-row .link-detail {
+  flex: 1;
+  min-width: 0;
+}
+
 .product-name {
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 700;
   color: #212121;
-  line-height: 2px;
+  line-height: 1.4;
   letter-spacing: 0.5px;
+  margin: 0;
   flex: 1;
 }
 
 .product-price {
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 600;
   color: #212121;
 }
@@ -378,6 +393,7 @@ body {
 /* 4. NÚT ADD TO CART (HIỆN RA KHI DI CHUỘT VÀO THẺ) */
 .add-to-cart-btn {
   width: 100%;
+  margin-top: auto;
   background-color: #333333;
   color: #ffffff;
   border: none;
@@ -508,37 +524,97 @@ body {
 
 
 .shop-main {
-  padding: 48px 0 100px 0;
+  padding: 48px 0 80px 0;
   background-color: #ffffff;
 }
 
+/* Dải tiêu đề nền kem tách biệt phía trên trang Shop */
+.shop-header-banner {
+  background-image: linear-gradient(rgba(18, 18, 18, 0.65), rgba(18, 18, 18, 0.65)), url(./images/Bannerhome.png);
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0;
+  text-align: center;
+}
 
 .shop-intro {
-  margin-bottom: 40px; 
-  max-width: 1000px; 
+  max-width: 640px;
+  margin: 0 auto;
 }
 
 .shop-intro-title {
-  font-size: 24px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  color: #212121;
-  margin-bottom: 10px;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #ffffff;
+  margin-bottom: 14px;
 }
 
 .shop-intro-desc {
   font-size: 14px;
-  line-height: 1.6;
-  color: #4a4a4a;
+  line-height: 1.7;
+  color: #ffffff;
 }
 
+
+
+/* Bố cục 2 cột trang Shop: Danh mục trái (220px) + Lưới sản phẩm phải */
+.shop-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* Thanh danh mục tĩnh bên trái */
+.shop-sidebar {
+  position: sticky;
+  top: 112px; 
+  margin-top: 30px;
+}
+
+.sidebar-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #212121;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.category-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.category-link {
+  display: block;
+  text-decoration: none;
+  font-size: 14px;
+  color: #666666;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.category-link:hover {
+  color: #212121;
+  transform: translateX(4px);
+}
+
+.category-link.active {
+  color: #0098db;
+  font-weight: 600;
+}
 
 .shop-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); 
-  column-gap: 24px; 
-  row-gap: 48px; 
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 24px;
+  row-gap: 25px;
 }
+
 /* ==========================================================================
   TRANG ĐĂNG NHẬP */
   
@@ -1299,6 +1375,7 @@ font-size: 24px;
 .detail-actions {
   display: flex;
   gap: 14px;
+  margin-top: 80px;
 }
 
 .detail-add-btn {
@@ -1346,6 +1423,4 @@ font-size: 24px;
 .related-section {
   padding: 70px 0 90px 0;
 }
-
-
 
